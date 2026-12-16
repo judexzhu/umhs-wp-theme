@@ -17,7 +17,10 @@ function umhs_core_install_demo( $force = false ) {
 
 	// Pretty permalinks must be on before Polylang builds its language URLs (set it before this request when possible).
 	update_option( 'permalink_structure', '/%postname%/' );
-	$data  = json_decode( file_get_contents( UMHS_CORE_DIR . '/demo/content.json' ), true );
+	$data  = array();
+	foreach ( glob( UMHS_CORE_DIR . '/demo/data/*.json' ) as $f ) { // site, pages, services, products, applications, projects
+		$data[ basename( $f, '.json' ) ] = json_decode( file_get_contents( $f ), true );
+	}
 	$langs = umhs_core_setup_polylang();
 	$pll   = function_exists( 'pll_set_post_language' ) && $langs;
 	$codes = $pll ? array( 'en', 'zh' ) : array( 'en' );
