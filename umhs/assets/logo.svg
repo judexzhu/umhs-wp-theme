@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 262 48" width="262" height="48" role="img" aria-label="UMHS U.S. Marine Hydraulic Solutions">
+  <!-- Placeholder logo: hex (bolt head / hydraulic fitting) + wave (marine). Replace with final brand mark. -->
+  <path d="M24 3 L42 13.5 V34.5 L24 45 L6 34.5 V13.5 Z" fill="none" stroke="#A2835B" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M12 25 q6 -6 12 0 t12 0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <path d="M12 32 q6 -6 12 0 t12 0" fill="none" stroke="#A2835B" stroke-width="3" stroke-linecap="round"/>
+  <rect x="22.5" y="11" width="3" height="11" fill="#FFFFFF"/>
+  <text x="54" y="31" font-family="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif" font-weight="700" font-size="27" letter-spacing="1" textLength="74" lengthAdjust="spacingAndGlyphs" fill="#FFFFFF">UMHS</text>
+  <path d="M139 10 V38" stroke="#647783" stroke-width="1"/>
+  <text x="148" y="21" textLength="64" lengthAdjust="spacingAndGlyphs" font-family="Barlow, Arial, sans-serif" font-weight="600" font-size="9.5" letter-spacing=".6" fill="#FFFFFF">U.S. MARINE</text>
+  <text x="148" y="34" textLength="110" lengthAdjust="spacingAndGlyphs" font-family="Barlow, Arial, sans-serif" font-weight="600" font-size="9.5" letter-spacing=".6" fill="#C9D3D8">HYDRAULIC SOLUTIONS</text>
+</svg>
